@@ -24,7 +24,7 @@
 - 🌐 Explore My Portfolio <a href="https://rabbihaque.dev" target="_blank"><b>rabbihaque.dev</b></a> and My <a href="https://drive.google.com/file/d/1aBWX6rvudCawfDe9ZK5tpECet5BjxzG7/view?usp=drive_link" target="_blank"><b>Resume</b></a>
 - 📝 I regularly write articles on <a href="https://linkedin.com/in/rhmunna143" target="_blank"><b>LinkedIn</b></a>
 - 📫 Feel free to reach me out <a href="mailto:rhmunna19@gmail.com" target="_blank"><b>Email</b></a>
-- 📍 Based in **Kushtia, Bangladesh** *(Open to Relocation in Dhaka)*
+- 📍 Based in **Kushtia, Bangladesh** *(Open to Relocation)*
 
 <br/>
 
