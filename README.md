@@ -8,7 +8,7 @@
   <ul align="center">
     <summary><h1 style="display: inline-block">Hi 👋, I'm MD. Rabbi Haque Munna</h1></summary>
     <!--- typo --->
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=550&lines=Full+Stack+Web+Developer;JavaScript+%26+TypeScript+Enthusiast;MERN+Stack+Specialist;Open+Source+Contributor;Full-Stack+Software+Engineer" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=550&lines=Full-Stack+Software+Engineer;Full+Stack+Web+Developer;JavaScript+%26+TypeScript+Enthusiast;Cloud+%26+AI+Integrations;Open+Source+Contributor" alt="Typing SVG" /></a>
   </ul>
 </div>
 
@@ -16,15 +16,15 @@
 
 <!--- about --->
 
-- 👋 Hi, I'm <a href="https://github.com/rhmunna143" target="_blank"><b>@rhmunna143</b></a>
-- 🖥️ I'm currently working on **React.js, Next.js, TypeScript and Redux** for frontend development.
-- 🗄️ Using **Node.js, Express.js, MongoDB, PostgreSQL, MySQL, and Prisma** for the backend.
-- 🛠️ I'm currently learning **React Native, Docker, and AWS Lambda**.
-- 💬 Ask me about **Full-Stack (React, Next, Node, Express, MongoDB, PostgreSQL)**.
-- 🌐 Explore My Portfolio <a href="https://munna-dev.web.app" target="_blank"><b>munna-dev.web.app</b></a> and My <a href="https://drive.google.com/file/d/1aBWX6rvudCawfDe9ZK5tpECet5BjxzG7/view?usp=drive_link" target="_blank"><b>Resume</b></a>
+- 👋 Hi, I'm <a href="https://github.com/rhmunna143" target="_blank"><b>@rhmunna143</b></a> — a **Full-Stack Software Engineer** with **3 years of experience** (currently at **SparkZone**, previously **NexStack Pte. Ltd.**).
+- 🖥️ Building frontends with **React.js, Next.js, TypeScript, Zustand, TanStack Query, and Tailwind CSS**.
+- 🗄️ Engineering backends with **Node.js, Express.js, Laravel, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, and Prisma ORM**.
+- ☁️ Working with **GCP, AWS Lambda, Docker, CI/CD, LangChain, RAG, and LLM Integrations**.
+- 💬 Ask me about **Full-Stack Architecture (Next.js, Node.js, Laravel, PostgreSQL), Cloud Deployments, and AI Integrations**.
+- 🌐 Explore My Portfolio <a href="https://rabbihaque.dev" target="_blank"><b>rabbihaque.dev</b></a> and My <a href="https://drive.google.com/file/d/1aBWX6rvudCawfDe9ZK5tpECet5BjxzG7/view?usp=drive_link" target="_blank"><b>Resume</b></a>
 - 📝 I regularly write articles on <a href="https://linkedin.com/in/rhmunna143" target="_blank"><b>LinkedIn</b></a>
 - 📫 Feel free to reach me out <a href="mailto:rhmunna19@gmail.com" target="_blank"><b>Email</b></a>
-- 📍 Based in **Kushtia, Bangladesh**
+- 📍 Based in **Kushtia, Bangladesh** *(Open to Relocation in Dhaka)*
 
 <br/>
 
@@ -49,27 +49,27 @@
 
 ### Languages:
 
-<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py" alt="Languages" /></a>
+<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=ts,js,php,html,css" alt="Languages" /></a>
 
-### CSS Frameworks & Libraries:
+### CSS Frameworks & UI Libraries:
 
-<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind,bootstrap" alt="CSS Frameworks & Libraries" /></a>
+<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind,materialui" alt="CSS Frameworks & UI Libraries" /></a>
 
-### JavaScript Frameworks & Libraries:
+### Frameworks, Backend & APIs:
 
-<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,nodejs,express" alt="JavaScript Frameworks & Libraries" /></a>
+<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,laravel,graphql" alt="Frameworks, Backend & APIs" /></a>
 
-### Database & ORM:
+### Databases & ORM:
 
-<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,prisma,supabase,firebase" alt="Database & ORM" /></a>
+<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma" alt="Databases & ORM" /></a>
 
-### Deployment Platforms:
+### Cloud & Deployment Platforms:
 
-<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=vercel,netlify" alt="Deployment Platforms" /></a>
+<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=gcp,aws,firebase,vercel" alt="Cloud & Deployment Platforms" /></a>
 
-### Tools & Technologies:
+### Tools & DevOps:
 
-<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=vscode,git,github,postman,docker,npm" alt="Tools & Technologies" /></a>
+<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=docker,linux,git,github,vscode,postman" alt="Tools & DevOps" /></a>
 
 <br/>
 
