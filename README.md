@@ -65,7 +65,7 @@
 
 ### Cloud & Deployment Platforms:
 
-<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=gcp,aws,firebase,vercel" alt="Cloud & Deployment Platforms" /></a>
+<a href="https://github.com/rhmunna143" target="_blank"><img src="https://skillicons.dev/icons?i=gcp,aws,azure,firebase,vercel" alt="Cloud & Deployment Platforms" /></a>
 
 ### Tools & DevOps:
 
